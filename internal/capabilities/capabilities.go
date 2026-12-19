@@ -87,12 +87,10 @@ func Build() Document {
 		RiskLevels: []string{
 			"info", "low", "medium", "high", "critical",
 		},
-		Authorized: "all active attack modules require explicit authorization " +
-			"via --authorized flag or AUTHORIZED=yes in caplet; passive reconnaissance " +
-			"modules do not require authorization",
+		Authorized: "policy-controlled authorization gating is planned; passive reconnaissance " +
+			"modules run read-only and operators must obtain written authorization before active use",
 		Capabilities: caps,
 		Commands: []Command{
-			{Name: "tui", Summary: "launch interactive terminal interface", OutputModes: []string{"terminal"}},
 			{Name: "wizard", Summary: "launch guided setup wizard", OutputModes: []string{"terminal"}},
 			{Name: "eval", Summary: "evaluate commands non-interactively", OutputModes: []string{"terminal", "json", "markdown", "yaml", "html"}},
 			{Name: "run", Summary: "execute a script or caplet", OutputModes: []string{"terminal", "json", "markdown", "yaml", "html"}},

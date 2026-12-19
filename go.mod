@@ -4,7 +4,6 @@ go 1.26.5
 
 require (
 	github.com/QYVORA/qyvora-script v0.1.0
-	github.com/QYVORA/qyvora-tui v0.11.0
 	github.com/chzyer/readline v1.5.1
 	github.com/elazarl/goproxy v1.8.5
 	github.com/google/gopacket v1.1.19

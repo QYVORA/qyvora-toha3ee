@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/toha3ee.png" alt="TOHA3EE" width="240">
+</p>
+
 # toha3ee
 
 ![Build](https://img.shields.io/github/actions/workflow/status/qyvora/qyvora-toha3ee/ci.yml?branch=main&label=CI)
@@ -199,8 +203,7 @@ Run `toha3ee modules` for the full, current catalogue. Highlights:
 
 The interactive session is retired and not built: `cmd/toha3ee/tui.go` carries
 `//go:build ignore`, and a bare `toha3ee` invocation prints usage. The shared
-QYVORA terminal application is disabled pending the redirect of qyvora-tui to
-the future AI orchestration layer. Use `toha3ee eval`, `toha3ee script`,
+QYVORA terminal application is disabled per Decision D1 (2026-12-19): frameworks are one-shot CLIs and the interactive TUI belongs exclusively to qyvora-ai. Use `toha3ee eval`, `toha3ee script`,
 `toha3ee run`, or `toha3ee wizard` instead.
 
 ## Scripting
